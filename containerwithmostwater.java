@@ -28,5 +28,6 @@ public class containerwithmostwater{
         }
         containerwithmostwater solution=new containerwithmostwater();
         System.out.println(solution.maxArea(height));
+        scanner.close();
     }
 }

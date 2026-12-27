@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class movezeroes {
-    public void movezeroes(int nums[]){
+    public void moveZeroes(int nums[]){
         int left=0;
         for(int right=0;right<nums.length;right++){
             if(nums[right]!=0){
@@ -21,7 +21,7 @@ public class movezeroes {
         for(int i=0;i<n;i++){
             arr[i]=sc.nextInt();
         }
-        new movezeroes().movezeroes(arr);
+        new movezeroes().moveZeroes(arr);
         System.out.print("Array after moving zeroes: ");
         for(int i=0;i<n;i++){
             System.out.print(arr[i] + " ");
